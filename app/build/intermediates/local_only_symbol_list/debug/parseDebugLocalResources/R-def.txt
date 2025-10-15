@@ -1,0 +1,26 @@
+R_DEF: Internal format may change without notice
+local
+color black
+color white
+drawable ic_launcher_background
+drawable ic_launcher_foreground
+id button_2224
+id edthoten2224
+id edtlop2224
+id edttuoi2224
+id hoten
+id hoten2224
+id lop
+id lop_2224
+id main
+id tuoi
+id tuoi_2224
+layout activity_main
+layout activity_second
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
+style Base.Theme.BTGK
+style Theme.BTGK
+xml backup_rules
+xml data_extraction_rules
